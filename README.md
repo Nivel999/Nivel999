@@ -1,29 +1,42 @@
 # Olá, eu sou Davi Oliveira 👋
 
-Desenvolvedor full stack em Brasília-DF. Construo produtos de ponta a ponta — banco, regra de negócio, interface, testes e deploy — e, cada vez mais, sistemas com **agentes de IA**.
+Desenvolvedor full stack em Brasília-DF e estudante de Ciência da Computação no UniCEUB. Construo produtos de ponta a ponta (banco, regra de negócio, interface, testes e deploy) e, cada vez mais, sistemas com **IA aplicada e agentes**.
+
+- 💼 Estagiário de dados na **Topocart**: OCR e análise de documentos de imóveis com LLM local, PostgreSQL e monitoramento.
+- 🛠️ Desenvolvedor full stack do **[Vagaluz](https://vagaluz.app)** na LunicoDev.
+- 🤖 Nos projetos pessoais: agentes com Claude, servidores MCP, automação de conteúdo e apps mobile.
 
 ## 🚀 Projetos em destaque
 
-> A maioria é privada (código de produto ou de cliente). Posso mostrar numa conversa.
+> A maioria é privada (código de produto, de cliente ou da empresa). Posso mostrar numa conversa.
 
-### Produto
+### Trabalho
 
-- **[Vagaluz](https://vagaluz.app)** (ex-Agendinha) — agendamento online com app do cliente e painel do gestor, PIX/cartão e confirmação no WhatsApp. Next.js + Supabase, regra de negócio em PL/pgSQL, RLS e pg_cron, 138 migrations, testes no banco, no front e E2E (Playwright em desktop, Android e iPhone). *Desenvolvedor full stack na LunicoDev.*
-- **[TapLead](https://taplead.app)** — PWA de prospecção: busca leads de um nicho no mapa (Google Places), identifica WhatsApp e Instagram e exporta para Excel. React + Supabase Edge Functions.
+- **[Vagaluz](https://vagaluz.app)** (ex-Agendinha) · *LunicoDev* — agendamento online para salões, com app do cliente, painel do gestor, Pix e cartão (Mercado Pago), confirmação e atendente com IA no WhatsApp e nota fiscal. Next.js 16 + Supabase, regra de negócio em PL/pgSQL com RLS e pg_cron, 158 migrations, deploy em Cloudflare Workers e 176 arquivos de teste (banco, front e E2E com Playwright em desktop, Android e iPhone).
+- **OCR-LLM** · *Topocart* — lê matrículas de imóveis e memoriais do INCRA/SIGEF e entrega os dados estruturados, cada um com a página de onde saiu. OCR com PaddleOCR + ONNX Runtime (~7× mais rápido que o motor padrão, com GPU), análise com LLM local (Ollama/Qwen3) para manter os dados pessoais na empresa (LGPD), regras que seguem a cadeia de atos da matrícula, coordenadas em UTM, nota de confiabilidade e worker PostgreSQL. Python.
+
+### Produtos próprios
+
+- **[TapLead](https://taplead.app)** — links dinâmicos para placas com NFC e QR Code: o dono troca o destino de uma placa já impressa a qualquer hora. Next.js e Worker de redirecionamento no Cloudflare + Supabase. Tem também um PWA de prospecção que busca leads no mapa (Google Places) e exporta para Excel.
+- **SendSocial** — app Android (Expo/React Native) que agenda posts do Instagram; quem publica é o servidor (Supabase Edge Functions + agendador). Testes pgTAP e CI no GitHub Actions.
+- **Fábrica de Vídeos** — um pedido em conversa vira um Reel pronto: roteiro, narração (TTS), legenda palavra por palavra, animação 2D/3D renderizada no navegador (three.js + ffmpeg) e agendamento no SendSocial. Conduzida por agente (Claude Code) com aprovação humana. TypeScript + Python.
 
 ### IA e automação
 
-- **OCR-LLM** — OCR de matrículas de imóveis (PaddleOCR + ONNX Runtime, 7× mais rápido que o motor padrão) e análise documental com LLM local (Ollama/Qwen3), com evidência por página.
-- **Chat Bots WhatsApp** — base reutilizável de chatbots com Claude; vertical de advocacia com triagem, consulta ao DataJud e mascaramento de dados (LGPD). FastAPI + React.
-- **Gerador de Estudo** — plugin do Claude Code que mede o que você sabe e gera um manual de estudos no Notion.
-- **MCP de Banco de Dados** — servidor MCP somente leitura para múltiplos PostgreSQL + criação assistida de relatórios Power BI.
+- **[postgres-mcp-readonly](https://github.com/Nivel999/postgres-mcp-readonly)** · *público* — servidor MCP para agentes consultarem vários PostgreSQL só para leitura: filtro de consultas, transação `READ ONLY`, timeout e limite de linhas. TypeScript.
+- **Chat Bots WhatsApp** — base reutilizável de chatbots com Claude; vertical de advocacia com triagem, consulta ao DataJud (CNJ) e mascaramento de dados (LGPD). FastAPI + React.
+- **Gerador de Estudo** — plugin do Claude Code que mede o que você sabe e gera um manual de estudos no Notion, com memória de longo prazo.
 - **Integrador de Documentação de APIs** — CLI: Postman → JSON / Google Sheets / XLSX / PostgreSQL.
 
-### Públicos
+### Mobile
 
-[tasktracker-projeto](https://github.com/Nivel999/tasktracker-projeto) · [Busca-CEP](https://github.com/Nivel999/Busca-CEP) · [OCR-de-PDF](https://github.com/Nivel999/OCR-de-PDF) · [flappy-bird-c](https://github.com/Nivel999/flappy-bird-c)
+- **Edificheck** — app de inspeção predial em Flutter + Supabase: projetos, ambientes, problemas com fotos, matriz GUT e relatório em PDF, em português, inglês e espanhol.
 
-Aqui você também encontra meus projetos acadêmicos, estudos e desafios de lógica e programação.
+### Públicos e acadêmicos
+
+[postgres-mcp-readonly](https://github.com/Nivel999/postgres-mcp-readonly) · [OCR-de-PDF](https://github.com/Nivel999/OCR-de-PDF) · [Busca-CEP](https://github.com/Nivel999/Busca-CEP) · [flappy-bird-c](https://github.com/Nivel999/flappy-bird-c) · [tasktracker-projeto](academicos/Bootcamp/tasktracker-projeto)
+
+Neste repositório também estão meus [projetos acadêmicos](academicos) (Java, interfaces web, bootcamp) e [estudos pessoais](pessoal).
 
 ## 🌐 Contato
 
@@ -49,6 +62,7 @@ Aqui você também encontra meus projetos acadêmicos, estudos e desafios de ló
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
@@ -59,6 +73,7 @@ Aqui você também encontra meus projetos acadêmicos, estudos e desafios de ló
 ![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 ### Plataformas e serviços em nuvem
 
@@ -81,6 +96,8 @@ Aqui você também encontra meus projetos acadêmicos, estudos e desafios de ló
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
