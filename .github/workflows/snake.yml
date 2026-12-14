@@ -1,0 +1,35 @@
+# Gera a cobrinha que come o gráfico de contribuições e publica os SVGs na branch `output`.
+# O README do perfil aponta para raw.githubusercontent.com/Nivel999/Nivel999/output/github-snake*.svg.
+name: Cobrinha das contribuições
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todo dia às 03:00 de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Gerar os SVGs da cobrinha
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#c6f432&color_dots=#161b22,#2b3a12,#58771a,#8fb827,#c6f432
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "Atualiza a cobrinha das contribuições"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
