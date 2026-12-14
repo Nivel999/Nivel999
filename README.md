@@ -19,13 +19,13 @@ Desenvolvedor full stack em Brasília-DF e estudante de Ciência da Computação
 
 - **[TapLead](https://taplead.app)** — links dinâmicos para placas com NFC e QR Code: o dono troca o destino de uma placa já impressa a qualquer hora. Next.js e Worker de redirecionamento no Cloudflare + Supabase. Tem também um PWA de prospecção que busca leads no mapa (Google Places) e exporta para Excel.
 - **SendSocial** — app Android (Expo/React Native) que agenda posts do Instagram; quem publica é o servidor (Supabase Edge Functions + agendador). Testes pgTAP e CI no GitHub Actions.
-- **Fábrica de Vídeos** — um pedido em conversa vira um Reel pronto: roteiro, narração (TTS), legenda palavra por palavra, animação 2D/3D renderizada no navegador (three.js + ffmpeg) e agendamento no SendSocial. Conduzida por agente (Claude Code) com aprovação humana. TypeScript + Python.
+- **Claquete** (Fábrica de Vídeos) — um pedido em conversa vira um Reel pronto: roteiro, narração (TTS), legenda palavra por palavra, animação 2D/3D renderizada no navegador (three.js + ffmpeg) e agendamento no SendSocial. Conduzida por agente (Claude Code) com aprovação humana. TypeScript + Python.
 
 ### IA e automação
 
 - **[postgres-mcp-readonly](https://github.com/Nivel999/postgres-mcp-readonly)** · *público* — servidor MCP para agentes consultarem vários PostgreSQL só para leitura: filtro de consultas, transação `READ ONLY`, timeout e limite de linhas. TypeScript.
 - **Chat Bots WhatsApp** — base reutilizável de chatbots com Claude; vertical de advocacia com triagem, consulta ao DataJud (CNJ) e mascaramento de dados (LGPD). FastAPI + React.
-- **Gerador de Estudo** — plugin do Claude Code que mede o que você sabe e gera um manual de estudos no Notion, com memória de longo prazo.
+- **Sabatina** — plugin do Claude Code que mede o que você sabe e gera um manual de estudos no Notion, com memória de longo prazo.
 - **Integrador de Documentação de APIs** — CLI: Postman → JSON / Google Sheets / XLSX / PostgreSQL.
 
 ### Mobile
