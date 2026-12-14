@@ -2,8 +2,8 @@
 
 Desenvolvedor full stack em Brasília-DF e estudante de Ciência da Computação no UniCEUB. Construo produtos de ponta a ponta (banco, regra de negócio, interface, testes e deploy) e, cada vez mais, sistemas com **IA aplicada e agentes**.
 
+- 🛠️ Meu principal projeto: desenvolvedor full stack do **[Vagaluz](https://vagaluz.app)** na LunicoDev, um SaaS de agendamento online para qualquer negócio que trabalha com horário marcado.
 - 💼 Estagiário de dados na **Topocart**: OCR e análise de documentos de imóveis com LLM local, PostgreSQL e monitoramento.
-- 🛠️ Desenvolvedor full stack do **[Vagaluz](https://vagaluz.app)** na LunicoDev.
 - 🤖 Nos projetos pessoais: agentes com Claude, servidores MCP, automação de conteúdo e apps mobile.
 
 ## 🚀 Projetos em destaque
@@ -12,7 +12,7 @@ Desenvolvedor full stack em Brasília-DF e estudante de Ciência da Computação
 
 ### Trabalho
 
-- **[Vagaluz](https://vagaluz.app)** (ex-Agendinha) · *LunicoDev* — agendamento online para salões, com app do cliente, painel do gestor, Pix e cartão (Mercado Pago), confirmação e atendente com IA no WhatsApp e nota fiscal. Next.js 16 + Supabase, regra de negócio em PL/pgSQL com RLS e pg_cron, 158 migrations, deploy em Cloudflare Workers e 176 arquivos de teste (banco, front e E2E com Playwright em desktop, Android e iPhone).
+- **[Vagaluz](https://vagaluz.app)** (ex-Agendinha) · *LunicoDev* · **projeto principal** — SaaS de agendamento online para qualquer negócio que trabalha com horário marcado (o salão de beleza é o primeiro caso de uso), com app do cliente, painel do gestor, Pix e cartão (Mercado Pago), confirmação e atendente com IA no WhatsApp e nota fiscal. Next.js 16 + Supabase, regra de negócio em PL/pgSQL com RLS e pg_cron, 158 migrations, deploy em Cloudflare Workers e 176 arquivos de teste (banco, front e E2E com Playwright em desktop, Android e iPhone).
 - **OCR-LLM** · *Topocart* — lê matrículas de imóveis e memoriais do INCRA/SIGEF e entrega os dados estruturados, cada um com a página de onde saiu. OCR com PaddleOCR + ONNX Runtime (~7× mais rápido que o motor padrão, com GPU), análise com LLM local (Ollama/Qwen3) para manter os dados pessoais na empresa (LGPD), regras que seguem a cadeia de atos da matrícula, coordenadas em UTM, nota de confiabilidade e worker PostgreSQL. Python.
 
 ### Produtos próprios
